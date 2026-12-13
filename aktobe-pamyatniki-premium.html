@@ -628,10 +628,23 @@ body{margin:0}
 .bname em{font-style:normal;font-weight:800;font-size:16px;letter-spacing:.06em;color:var(--accent)}
 .bname span{font-weight:600;font-size:12px;color:var(--ink-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .map-loading .izgo-big{width:132px;height:132px;border-radius:30px;box-shadow:0 10px 30px rgba(0,0,0,.25);margin-bottom:6px}
+.ctrl{align-items:flex-end}
+.ctrl button.installbtn{width:auto;height:44px;display:flex;align-items:center;gap:8px;padding:0 14px 0 9px;border-radius:999px;background:var(--accent);color:var(--on-accent);font-size:14px;font-weight:700;box-shadow:var(--shadow)}
+.ctrl button.installbtn[hidden]{display:none}
+.installbtn img{border-radius:7px;display:block}
+.itip{position:fixed;inset:0;z-index:200;display:grid;place-items:center;background:rgba(10,14,20,.55);padding:20px}
+.itip[hidden]{display:none}
+.itip-box{background:var(--panel);color:var(--ink);border-radius:20px;max-width:360px;width:100%;padding:22px 20px 18px;text-align:center;box-shadow:var(--shadow)}
+.itip-box img{border-radius:16px}
+.itip-box h3{margin:10px 0 8px;font-size:18px}
+.itip-box ol{text-align:left;margin:0 0 16px;padding-left:22px;line-height:1.55;font-size:15px}
+.itip-box b{color:var(--accent)}
+.itip-ok{border:none;background:var(--accent);color:var(--on-accent);font-weight:700;border-radius:12px;padding:11px 26px;font-size:15px;cursor:pointer}
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><path id="hybrid-horn" d="M48 43 C48 24 42 7 24 7 L22.271 7.233 L20.582 7.614 L18.946 8.138 L17.375 8.798 L15.880 9.587 L14.472 10.497 L13.160 11.520 L11.954 12.644 L10.860 13.860 L9.885 15.156 L9.035 16.522 L8.315 17.944 L7.728 19.412 L7.277 20.913 L6.962 22.435 L6.784 23.964 L6.742 25.490 L6.833 27.000 L7.055 28.482 L7.404 29.926 L7.874 31.321 L8.460 32.656 L9.155 33.922 L9.951 35.111 L10.840 36.214 L11.814 37.225 L12.863 38.137 L13.977 38.945 L15.147 39.644 L16.361 40.231 L17.610 40.704 L18.882 41.061 L20.168 41.301 L21.456 41.426 L22.737 41.436 L24.000 41.333 L25.236 41.122 L26.434 40.806 L27.588 40.389 L28.687 39.877 L29.725 39.277 L30.694 38.595 L31.589 37.839 L32.404 37.015 L33.133 36.133 L33.774 35.201 L34.323 34.228 L34.777 33.222 L35.136 32.193 L35.398 31.149 L35.564 30.099 L35.635 29.052 L35.613 28.016 L35.500 27.000 L35.299 26.011 L35.015 25.058 L34.652 24.146 L34.215 23.282 L33.709 22.473 L33.141 21.722 L32.518 21.036 L31.845 20.417 L31.130 19.870 L30.380 19.396 L29.603 18.998 L28.806 18.677 L27.995 18.432 L27.180 18.264 L26.365 18.173 L25.560 18.155 L24.769 18.210 L24.000 18.333 L23.258 18.523 L22.550 18.775 L21.879 19.085 L21.251 19.448 L20.670 19.859 L20.139 20.312 L19.661 20.803 L19.239 21.326 L18.873 21.873 L18.567 22.441 L18.319 23.022 L18.130 23.611 L18.000 24.202 L17.927 24.790 L17.909 25.368 L17.945 25.932 L18.032 26.478 L18.167 27.000 L18.346 27.495 L18.565 27.958 L18.822 28.388 L19.110 28.780 L19.427 29.133 L19.766 29.444 L20.124 29.714 L20.496 29.940 L20.877 30.123 L21.262 30.263 L21.647 30.360 L22.028 30.416 L22.400 30.432 L22.759 30.411 L23.101 30.354 L23.424 30.264 L23.725 30.145 L24.000 30.000"/><symbol id="kosh" viewBox="0 0 96 64"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M48 8V49M41 49H55L48 60Z"/><use href="#hybrid-horn"/><use href="#hybrid-horn" transform="translate(96 0) scale(-1,1)"/></g></symbol><pattern id="hybrid-border" width="96" height="48" patternUnits="userSpaceOnUse" patternTransform="scale(.625)"><use href="#kosh" x="8" y="0" width="80" height="48"/><path d="M0 24H10M86 24H96" stroke="currentColor" stroke-width="2"/><path d="M0 10L5 18H-5Z M96 10L101 18H91Z" fill="currentColor"/></pattern><symbol id="hybrid-corner" viewBox="0 0 96 96"><path d="M8 86V8H86" fill="none" stroke="currentColor" stroke-width="5"/><g transform="translate(18 16) rotate(-45 30 30)"><use href="#kosh" x="0" y="0" width="60" height="55"/></g></symbol><g id="hybrid-arm"><path d="M48 24V13M48 15C45 15 44 5 38 5C30 5 30 16 37 16C42 16 42 10 38 10"/><path d="M48 15C45 15 44 5 38 5C30 5 30 16 37 16C42 16 42 10 38 10" transform="translate(96 0) scale(-1,1)"/></g><symbol id="hybrid-rosette" viewBox="0 0 96 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M48 24L56 32L48 40L40 32Z"/><use href="#hybrid-arm"/><use href="#hybrid-arm" transform="rotate(90 48 32)"/><use href="#hybrid-arm" transform="rotate(180 48 32)"/><use href="#hybrid-arm" transform="rotate(270 48 32)"/></g></symbol><pattern id="hybrid-sheet-border" width="96" height="48" patternUnits="userSpaceOnUse" patternTransform="scale(.25)" style="color:var(--accent)"><use href="#kosh" x="8" width="80" height="48"/></pattern></defs></svg>
 <div class="map-loading" id="mapLoading" role="status"><img class="izgo-big" src="img/brand/izgo-512.webp" alt="IZGO — Тарихқа жол аш" width="132" height="132"><p>Карта жүктелуде / Загружаем карту</p></div>
+<div class="itip" id="iTip" hidden role="dialog" aria-modal="true" aria-labelledby="iTipH"><div class="itip-box"><img src="img/brand/izgo-192.png" alt="IZGO" width="72" height="72"><h3 id="iTipH"></h3><ol id="iTipL"></ol><button type="button" class="itip-ok" id="iTipOk">OK</button></div></div>
 <div class="app">
   <header class="top">
     <svg class="identity-strip" aria-hidden="true"><rect width="100%" height="100%" fill="url(#hybrid-border)"/></svg>
@@ -669,6 +682,7 @@ body{margin:0}
       </g>
     </svg>
     <div class="ctrl">
+      <button class="installbtn" id="installBtn" type="button" hidden><img src="img/brand/izgo-64.png" alt="" width="26" height="26"><span id="installLbl">Орнату</span></button>
       <div class="grp"><button id="zin" type="button">+</button><button id="zout" type="button">−</button></div>
       <button id="loc" class="solo" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></button>
     </div>
@@ -1556,3 +1570,23 @@ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>scheduleLa
 </script>
 
 <script>if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))</script>
+<script>
+(()=>{const btn=document.getElementById("installBtn"),lbl=document.getElementById("installLbl"),tip=document.getElementById("iTip");
+const kk=()=>(typeof L==="undefined"||L==="kk");
+const standalone=matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
+const ua=navigator.userAgent,ios=/iphone|ipad|ipod/i.test(ua)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1),android=/android/i.test(ua),mobile=ios||android;
+let dp=null;const setLbl=()=>{lbl.textContent=kk()?"Орнату":"Установить";btn.title=kk()?"IZGO-ны телефонға орнату":"Установить IZGO на телефон"};
+const show=()=>{if(standalone)return;setLbl();btn.hidden=false};
+addEventListener("beforeinstallprompt",e=>{e.preventDefault();dp=e;show()});
+addEventListener("appinstalled",()=>{btn.hidden=true;dp=null});
+if(mobile)show();
+document.querySelectorAll("[data-lang]").forEach(b=>b.addEventListener("click",()=>setTimeout(setLbl,0)));
+const steps=()=>{const share='<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-3px"><path d="M12 3v12M8 7l4-4 4 4M5 12v7h14v-7"/></svg>';
+ if(ios)return kk()?["Сілтемені <b>Safari</b>-де ашыңыз","Төмендегі <b>Бөлісу</b> "+share+" батырмасын басыңыз","<b>«Басты экранға»</b> (На экран «Домой») таңдаңыз","<b>Қосу</b> басыңыз — IZGO белгішесі пайда болады"]:["Откройте ссылку в <b>Safari</b>","Нажмите <b>Поделиться</b> "+share+" внизу экрана","Выберите <b>«На экран „Домой“»</b>","Нажмите <b>Добавить</b> — появится иконка IZGO"];
+ return kk()?["Сілтемені <b>Chrome</b>-да ашыңыз","Жоғарғы оң жақтағы <b>⋮</b> мәзірін басыңыз","<b>«Қолданбаны орнату»</b> немесе <b>«Басты экранға қосу»</b> таңдаңыз","<b>Орнату</b> басыңыз — IZGO белгішесі пайда болады"]:["Откройте ссылку в <b>Chrome</b>","Нажмите меню <b>⋮</b> вверху справа","Выберите <b>«Установить приложение»</b> или <b>«Добавить на главный экран»</b>","Нажмите <b>Установить</b> — появится иконка IZGO"]};
+btn.onclick=async()=>{if(dp){dp.prompt();try{const r=await dp.userChoice;if(r.outcome==="accepted")btn.hidden=true}catch(e){}dp=null;return}
+ document.getElementById("iTipH").textContent=kk()?"IZGO-ны телефонға орнату":"Установить IZGO на телефон";
+ document.getElementById("iTipL").innerHTML=steps().map(s=>"<li>"+s+"</li>").join("");tip.hidden=false;document.getElementById("iTipOk").focus()};
+const close=()=>{tip.hidden=true;btn.focus()};document.getElementById("iTipOk").onclick=close;tip.onclick=e=>{if(e.target===tip)close()};
+addEventListener("keydown",e=>{if(e.key==="Escape"&&!tip.hidden)close()});})();
+</script>
