@@ -2,7 +2,7 @@
 python -I build_streets.py
 """
 import json, math, re, collections
-LON0, LON1, LAT0, LAT1 = 57.125, 57.25, 50.249, 50.325
+LON0, LON1, LAT0, LAT1 = 57.125, 57.385, 50.249, 50.36
 KX = 12800.0
 KY = KX / math.cos(math.radians(50.29))
 W, H = (LON1 - LON0) * KX, (LAT1 - LAT0) * KY

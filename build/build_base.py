@@ -3,8 +3,8 @@ Usage: python -I build_base.py base.json out_svg.txt
 """
 import json, sys, math
 
-LON0, LON1 = 57.125, 57.25
-LAT0, LAT1 = 50.249, 50.325
+LON0, LON1 = 57.125, 57.385
+LAT0, LAT1 = 50.249, 50.36
 KX = 12800.0
 KY = KX / math.cos(math.radians(50.29))
 W = (LON1 - LON0) * KX
